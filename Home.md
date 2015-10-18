@@ -1,0 +1,4 @@
+- El servidor se encuentra alojado en: **OpenShift**
+- Tecnología: **Tomcat 7 (JBoss EWS 2.0)**
+- Base de Datos (tecnología): **MySQL 5.5**
+- Base de Datos (administración): **phpMyAdmin 4.0**
