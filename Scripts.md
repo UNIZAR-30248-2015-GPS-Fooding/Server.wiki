@@ -20,6 +20,11 @@ Script para crear una nueva rama en los repositorios de Github y Openshift. Pedi
 
 >Por ejemplo, si queremos crear una nueva rama llamada `rama_ejemplo` a partir de `master`, deberemos introducir: primero, el directorio donde está el proyecto, como se ve en ejemplos anteriores; después, pedirá "Branch to start:", es decir, la rama a partir de la que queremos sacar una nueva. En este caso, sería la rama `master`. Por último, pedirá "New branch's name:", que es el nombre de la nueva rama. En nuestro ejemplo, responderíamos con `rama_ejemplo`.
 
-# Script `merge_delete_branch.bat` / `merge_delete_branch.sh`
+# Script `merge_branch.bat` / `merge_branch.sh`
 
-Script para mergear una rama con la rama `master`. Pide el directorio donde tengamos el proyecto en local y el nombre de la rama a mergear. Tras ejecutar este script, si todo sale bien tendremos la rama mergeada con `master` y la rama mergeada se habrá borrado.
+Script para mergear una rama con la rama `master`. Pide el directorio donde tengamos el proyecto en local y el nombre de la rama a mergear. Tras ejecutar este script, si todo sale bien tendremos la rama mergeada con `master`.
+
+
+# Script `delete_branch.bat` / `delete_branch.sh`
+
+Script para una rama. Pide el directorio donde tengamos el proyecto en local y el nombre de la rama a borrar. Tras ejecutar este script, si todo sale bien tendremos la rama borrada y estaremos en `master` de nuevo.
