@@ -1,5 +1,5 @@
 # Client tools de OpenShift
-Antes de empezar con la instalación de las client tools de OpenShift, se ha decrear una cuenta en [OpenShift](https://www.openshift.com/).
+Antes de empezar con la instalación de las client tools de OpenShift, se ha de crear una cuenta en [OpenShift](https://www.openshift.com/).
 
 1. Instalar **ruby** (última versión): 
 
