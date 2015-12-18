@@ -6,6 +6,7 @@ En OpenShift, para que Maven ejecute los tests de forma automática hay que modi
 
 Los contenidos de este fichero serán los siguientes:
 > \#!/bin/sh
+>
 > export MAVEN_ARGS="clean package -Popenshift"
 
 Si se cambia de Tomcat7 a otro Tomcat (u otra aplicación), se debe sustituir la parte de jbossews-2.0 por la de la nueva aplicación en concreto.
