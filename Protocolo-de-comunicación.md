@@ -127,5 +127,5 @@ El servidor responderá de la siguiente forma:
 > \</request\>
 
 > \<response id=”9”\>
-> \<valoracion\>numero\</valoracion\>
+> \<valoracion\>numero real\</valoracion\>
 > \</response\>
