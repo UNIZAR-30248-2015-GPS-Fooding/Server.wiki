@@ -95,6 +95,7 @@ El servidor responderá de la siguiente forma:
 ## Publicar nuevas recetas
 
 > \<request id=”7”\>
+> \<mail\>mail\</mail\>
 > \<nombre\>nombre\</nombre\>
 > \<tipo\>tipo\</tipo\>
 > \<instrucciones\>instrucciones\</instrucciones\>
