@@ -141,9 +141,9 @@ El servidor responderá de la siguiente forma:
 > \</request\>
 
 > \<response id=”10”\>
-> <usuario>
-> <nick>nick</nick>
-> <score>numero</score>
-> <receta id="numero">nombre</receta>
-> </usuario>
+> \<usuario\>
+> \<nick\>nick\</nick\>
+> \<score\>numero\</score\>
+> \<receta id="numero"\>nombre\</receta\>
+> \</usuario\>
 > \</response\>
