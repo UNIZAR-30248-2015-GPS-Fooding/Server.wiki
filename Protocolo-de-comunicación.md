@@ -12,6 +12,9 @@ Servidor y cliente intercambiarán información a través de XML. Las peticiones
 * Si se quiere registrar a un usuario, id=5
 * Si se quiere loguear a un usuario, id=6
 * Si el usuario quiere publicar una nueva receta, id=7
+* Si el usuario quiere valorar una receta, id=8
+* Si el usuario quiere ver la valoración media de una receta, id=9
+* Si el usuario quiere la lista de usuarios, id=10
 
 Las peticiones del cliente tendrán el siguiente formato:
 > \<request id=”identificador”\>
@@ -129,4 +132,18 @@ El servidor responderá de la siguiente forma:
 
 > \<response id=”9”\>
 > \<valoracion\>numero real\</valoracion\>
+> \</response\>
+
+## Lista de usuarios
+
+> \<request id=”10”\>
+> \<test\>yes|no\</test\>
+> \</request\>
+
+> \<response id=”10”\>
+> <usuario>
+> <nick>nick</nick>
+> <score>numero</score>
+> <receta id="numero">nombre</receta>
+> </usuario>
 > \</response\>
