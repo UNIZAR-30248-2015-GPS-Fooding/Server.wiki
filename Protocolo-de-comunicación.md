@@ -137,7 +137,7 @@ El servidor responderá de la siguiente forma:
 ## Lista de usuarios
 
 > \<request id=”10”\>
-> \<nombre\>nombre\</nombre\>
+> \<nick\>nick\</nick\>
 > \<test\>yes|no\</test\>
 > \</request\>
 
