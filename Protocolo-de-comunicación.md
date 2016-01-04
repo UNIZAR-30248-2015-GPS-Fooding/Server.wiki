@@ -71,6 +71,22 @@ El servidor responderá de la siguiente forma:
 
 ## Usuarios
 
+## Información de un usuario
+
+> \<request id=”2”\>
+> \<mail\>mail\</mail\>
+> \<test\>yes|no\</test\>
+> \</request\>
+
+> \<response id=”2”\>
+> \<usuario\>
+> \<mail\>mail\</mail\>
+> \<nick\>nick\</nick\>
+> \<score\>numero\</score\>
+> \<receta id="numero"\>nombre\</receta\>
+> \</usuario\>
+> \</response\>
+
 ### Crear usuario
 
 > \<request id=”5”\>
@@ -143,8 +159,8 @@ El servidor responderá de la siguiente forma:
 
 > \<response id=”10”\>
 > \<usuario\>
+> \<mail\>mail\</mail\>
 > \<nick\>nick\</nick\>
 > \<score\>numero\</score\>
-> \<receta id="numero"\>nombre\</receta\>
 > \</usuario\>
 > \</response\>
