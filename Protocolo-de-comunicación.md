@@ -79,12 +79,10 @@ El servidor responderá de la siguiente forma:
 > \</request\>
 
 > \<response id=”2”\>
-> \<usuario\>
 > \<mail\>mail\</mail\>
 > \<nick\>nick\</nick\>
 > \<score\>numero\</score\>
 > \<receta id="numero"\>nombre\</receta\>
-> \</usuario\>
 > \</response\>
 
 ### Crear usuario
