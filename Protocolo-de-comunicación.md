@@ -4,8 +4,8 @@
 
 Servidor y cliente intercambiarán información a través de XML. Las peticiones del cliente y las respuestas del servidor tendrán un identificador para distinguir las distintas peticiones:
 
-* Si el usuario requiere recetas, id=1
 * Si el usuario quiere la lista de ingredientes disponibles, id=0
+* Si el usuario quiere información de una receta, id=1
 * Si el usuario quiere información de usuarios, id=2
 * Si el usuario quiere información de grupos, id=3
 * Si el usuario quiere la lista de tipos, id=4
@@ -15,6 +15,7 @@ Servidor y cliente intercambiarán información a través de XML. Las peticiones
 * Si el usuario quiere valorar una receta, id=8
 * Si el usuario quiere ver la valoración media de una receta, id=9
 * Si el usuario quiere la lista de usuarios, id=10
+* Si el usuario quiere la lista de recetas, id=11
 
 Las peticiones del cliente tendrán el siguiente formato:
 > \<request id=”identificador”\>
@@ -37,6 +38,22 @@ El servidor responderá de la siguiente forma:
 > ...
 > \</response\>
 
+## Información de una receta
+
+> \<request id=”1”\>
+> \<id\>id\</id\>
+> \</request\>
+
+> \<response id=”1”\>
+> \<id\>id\</id\>
+> \<nombre\>nombre\</nombre\>
+> \<tipo\>tipo\</tipo\>
+> \<instrucciones\>instrucciones\</instrucciones\>
+> \<me_gusta\>número\</me_gusta\>
+> \<no_me_gusta\>número\</no_me_gusta\>
+> \<ingrediente cantidad=”no” uds=”uds”\>nombre\</ingrediente\>...
+> \</response\>
+
 ## Lista de tipos
 
 > \<request id=”4”\>
@@ -46,27 +63,6 @@ El servidor responderá de la siguiente forma:
 > \<tipo\>nombre\</tipo\>
 > \<tipo\>nombre\</tipo\>
 >...
-> \</response\>
-
-## Obtener recetas
-
-> \<request id=”1”\>
-> \<nombre\>nombre\</nombre\>
-> \<tipo\>tipo\</tipo\>
-> \<ingrediente\>ingrediente\</ingrediente\>
-> ...
-> \</request\>
-
-> \<response id=”1”\>
-> \<receta\>
-> \<id\>id\</id\>
-> \<nombre\>nombre\</nombre\>
-> \<tipo\>tipo\</tipo\>
-> \<instrucciones\>instrucciones\</instrucciones\>
-> \<me_gusta\>número\</me_gusta\>
-> \<no_me_gusta\>número\</no_me_gusta\>
-> \<ingrediente cantidad=”no” uds=”uds”\>nombre\</ingrediente\>
-> \</receta\>
 > \</response\>
 
 ## Usuarios
@@ -146,6 +142,23 @@ El servidor responderá de la siguiente forma:
 
 > \<response id=”9”\>
 > \<valoracion\>numero real\</valoracion\>
+> \</response\>
+
+## Lista de recetas
+
+> \<request id=”11”\>
+> \<nombre\>nombre\</nombre\>
+> \<tipo\>tipo\</tipo\>
+> \<ingrediente\>ingrediente\</ingrediente\>
+> ...
+> \</request\>
+
+> \<response id=”11”\>
+> \<receta\>
+> \<id\>id\</id\>
+> \<nombre\>nombre\</nombre\>
+> \<tipo\>tipo\</tipo\>
+> \</receta\>
 > \</response\>
 
 ## Lista de usuarios
