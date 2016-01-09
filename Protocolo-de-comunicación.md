@@ -49,6 +49,8 @@ El servidor responderá de la siguiente forma:
 > \<nombre\>nombre\</nombre\>
 > \<tipo\>tipo\</tipo\>
 > \<instrucciones\>instrucciones\</instrucciones\>
+> \<nick_autor\>nick_autor\</nick_autor\>
+> \<mail_autor\>mail_autor\</mail_autor\>
 > \<me_gusta\>número\</me_gusta\>
 > \<no_me_gusta\>número\</no_me_gusta\>
 > \<ingrediente cantidad=”no” uds=”uds”\>nombre\</ingrediente\>...
