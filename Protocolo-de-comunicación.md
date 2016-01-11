@@ -181,3 +181,46 @@ El servidor responderá de la siguiente forma:
 > \<score\>numero\</score\>
 > \</usuario\>
 > \</response\>
+
+## Favoritos
+
+## Lista de recetas favoritas
+> \<request id=”12”\>
+> \<mail\>mail\</mail\>
+> \<test\>yes|no\</test\>
+> \</request\>
+
+> \<response id=”12”\>
+> \<receta\>
+> \<id\>id\</id\>
+> \<nombre\>nombre\</nombre\>
+> \<tipo\>tipo\</tipo\>
+> \<favorita\>true|false\</favorita\>
+> \<me_gusta\>número\</me_gusta\>
+> \<no_me_gusta\>número\</no_me_gusta\>
+> \</receta\>
+> \</response\>
+
+## Usuario marca receta favorita
+
+> \<request id=”13”\>
+> \<mail\>mail\</mail\>
+> \<id\>id\</id\>
+> \<test\>yes|no\</test\>
+> \</request\>
+
+> \<response id=”13”\>
+> \<hecho\>yes|no\</hecho\>
+> \</response\>
+
+## Usuario tiene receta favorita
+
+> \<request id=”14”\>
+> \<mail\>mail\</mail\>
+> \<id\>id\</id\>
+> \<test\>yes|no\</test\>
+> \</request\>
+
+> \<response id=”14”\>
+> \<favorita\>yes|no\</favorita\>
+> \</response\>
