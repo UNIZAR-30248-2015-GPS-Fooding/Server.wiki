@@ -42,6 +42,7 @@ El servidor responderá de la siguiente forma:
 
 > \<request id=”1”\>
 > \<id\>id\</id\>
+> \<test\>yes|no\</test\>
 > \</request\>
 
 > \<response id=”1”\>
@@ -153,6 +154,7 @@ El servidor responderá de la siguiente forma:
 > \<tipo\>tipo\</tipo\>
 > \<ingrediente\>ingrediente\</ingrediente\>
 > ...
+> \<test\>yes|no\</test\>
 > \</request\>
 
 > \<response id=”11”\>
