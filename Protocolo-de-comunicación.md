@@ -73,7 +73,7 @@ El servidor responderá de la siguiente forma:
 
 ## Usuarios
 
-## Información de un usuario
+### Información de un usuario
 
 > \<request id=”2”\>
 > \<mail\>mail\</mail\>
@@ -111,7 +111,7 @@ El servidor responderá de la siguiente forma:
 > \<hecho\>yes|no\</hecho\>
 > \</response\>
 
-## Publicar nuevas recetas
+### Publicar nuevas recetas
 
 > \<request id=”7”\>
 > \<mail\>mail\</mail\>
@@ -126,7 +126,7 @@ El servidor responderá de la siguiente forma:
 > \<hecho\>yes|no\</hecho\>
 > \</response\>
 
-## Valorar recetas
+### Valorar recetas
 
 > \<request id=”8”\>
 > \<id\>i\</id\>
