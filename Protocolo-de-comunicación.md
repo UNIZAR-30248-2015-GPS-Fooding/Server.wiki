@@ -16,6 +16,9 @@ Servidor y cliente intercambiarán información a través de XML. Las peticiones
 * Si el usuario quiere ver la valoración media de una receta, id=9
 * Si el usuario quiere la lista de usuarios, id=10
 * Si el usuario quiere la lista de recetas, id=11
+* Si el usuario quiere su lista de recetas favoritas, id=12
+* Si el usuario quiere marcar como favorita una receta, id=13
+* Si el usuario quiere comprobar si una receta es favorita, id=14
 
 Las peticiones del cliente tendrán el siguiente formato:
 > \<request id=”identificador”\>
