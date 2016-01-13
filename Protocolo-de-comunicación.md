@@ -198,7 +198,6 @@ El servidor responderá de la siguiente forma:
 > \<id\>id\</id\>
 > \<nombre\>nombre\</nombre\>
 > \<tipo\>tipo\</tipo\>
-> \<favorita\>true|false\</favorita\>
 > \<me_gusta\>número\</me_gusta\>
 > \<no_me_gusta\>número\</no_me_gusta\>
 > \</receta\>
